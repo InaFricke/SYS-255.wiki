@@ -31,5 +31,10 @@ LAN IP: 10.0.5.2
 
 Use windows GUI to create a user and give it admin privileges
 
+admin
+
+ina.fricke
+H****S**11
+
 
 
