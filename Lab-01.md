@@ -1,5 +1,10 @@
 # Lab 01 | Environment Setup
 
+### Helpful links
+
+URL for Remote Access to get on Champlain Network: https://viewportal.champlain.edu/
+URL for vSphere once on Champlain Network:  [https://vcenter02.cyber.local](https://vcenter01.cyber.local/)
+
 <img width="645" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/f9c4ccba-d5db-4c29-b3d4-8c497d040703">
 
 I had to go in and add a second network adapter. 
