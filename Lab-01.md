@@ -41,5 +41,22 @@ admin
 ina.fricke
 H****S**11
 
+## Commands
 
+whoami
+
+ping -n 1 google.com
+
+<img width="353" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/445bfd1a-ff5e-49a0-9c18-71bd63521730">
+
+
+ipconfig/all
+
+<img width="467" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/caf6c424-3c60-4742-92a1-33a6e90fd788">
+
+## Issues
+
+When I tried to ping there was no outgoing traffic. 
+
+I tried setting the interface for WAN agian and did th eupstream gateway correctly and the ping worked.
 
