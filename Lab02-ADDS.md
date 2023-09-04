@@ -7,4 +7,9 @@ vcenter02.cyber.local
 win10 can ping 10.0.5.2
 Successful ping
 
-Ping diagnostic tool that does ICMP
+#### Ping diagnostic tool that does ICMP
+DNS name to number
+
+ping name and ip to test the DNS
+
+# 
