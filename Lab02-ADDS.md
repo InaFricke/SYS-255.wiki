@@ -16,7 +16,7 @@ ping name and IP to test the DNS
 # Server 2019
 Adjust network adapter to SYS255LAN
 
-Admin PW: champlain one
+Admin PW: champlain google one
 
 Open Server Manager
 
@@ -28,5 +28,51 @@ change adapter options
 
 Ethernet 0
  1pv4 properties
+
+### Set internet
+
+IP Address:  10.0.5.5
+Netmask: 255.255.255.0
+Gateway 10.0.5.2 (Make sure fw01 is running).
+DNS 10.0.5.2
+
+### re-name
+Search in settings "Re-name"
+ad01-ina
+
+Reboot
+
+### Check network connectivity
+
+whoami -to make sure the name change worked
+
+ping -google.com and 8.8.8.8 to check DNS and internet connectivity
+
+### Add role
+
+F5 reloads page
+
+Select manage > add roles and features > wizard starts use defaults > select Active directory domain services under server roles > add features > restart destination server
+
+Had to force restart did not do it automatically for some reason.
+
+## Promotion
+
+Select Add a new forest
+set root name to 
+
+ina.local
+
+DSRM password: My Champlain Google +DSRM
+
+## DNS Error
+
+
+
+
+
+
+
+
 
 
