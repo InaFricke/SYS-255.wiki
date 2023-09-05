@@ -70,10 +70,12 @@ DSRM password: My Champlain Google +DSRM
 
 ran whoami to check that I was admin
 
-create new host name under local
+create new hostname under local
 
 fw01-ina
 <img width="263" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/46c8a678-1ad7-417a-8090-d2cfc6b199a2">
+
+successful ping of fw01-ina
 
 
 
