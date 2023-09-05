@@ -119,6 +119,21 @@ WKS01 said server unknown After a quick Google search I believe it was because I
 
 did not fix it
 
+I forgot to add the A record for both the firewall and the AD
+
+## Explore Active Directory and DNS, and a number related tech/terms.
+
+### **Records**
+
+DNS records are created and stored in the zone file
+
+can be thought of as listings or directories
+
+they are used to direct DNS queries to the correct place
+
+<img width="770" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/0a3b09b3-0c9b-482b-8afc-4ad695681d83">
+
+helpful website/ research source: https://constellix.com/news/dns-record-types-cheat-sheet
 
 
 
