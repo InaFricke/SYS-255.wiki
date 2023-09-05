@@ -112,6 +112,11 @@ ping ina.local worked
 
 settings>change workgroup name
 
+## Troubleshooting
+<img width="568" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/32714df6-8d95-4f32-bc31-874fbf62a8c4">
+
+WKS01 said server unknown After a quick Google search I believe it was because I configured the reverse lookup zone incorrectly. There was know IP adress configured so I entered 10.0.5.2
+
 
 
 
