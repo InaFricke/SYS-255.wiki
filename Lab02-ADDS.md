@@ -16,6 +16,7 @@ ping name and IP to test the DNS
 # Server 2019
 Adjust network adapter to SYS255LAN
 
+
 Admin PW: champlain google one
 
 Open Server Manager
@@ -58,7 +59,7 @@ Had to force restart did not do it automatically for some reason.
 
 ## Promotion
 
-Select Add a new forest
+Select Add a New forest
 set root name to 
 
 ina.local
@@ -66,6 +67,15 @@ ina.local
 DSRM password: My Champlain Google +DSRM
 
 ## DNS Error
+
+ran whoami to check that I was admin
+
+create new host name under local
+
+fw01-ina
+<img width="263" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/46c8a678-1ad7-417a-8090-d2cfc6b199a2">
+
+
 
 
 
