@@ -70,13 +70,25 @@ DSRM password: My Champlain Google +DSRM
 
 ran whoami to check that I was admin
 
-create new hostname under local
+create a new hostname under local
 
 fw01-ina
 <img width="263" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/46c8a678-1ad7-417a-8090-d2cfc6b199a2">
 
 successful ping of fw01-ina
 
+## Reverse DNS
+
+<img width="566" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/200eb21a-b2b1-409c-a732-833561fcd7e3">
+Add new PTR record 
+
+complete wizard
+<img width="566" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/eaf36574-0e97-4dec-abe9-0b26e58962f3">
+
+
+## Named domain users
+
+<img width="329" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/8ef6679e-d42d-447a-bb6d-e0dfc3dca7f6">
 
 
 
