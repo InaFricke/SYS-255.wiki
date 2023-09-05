@@ -92,9 +92,25 @@ complete wizard
 
 ina.fricke-adm
 H****S**11
+added to the admin group
 
+new user
+ina.fricke
+H****S**22
 
+## WKS01
 
+ethernet>properties>ipv4>properties> 10.0.5.5
+
+<img width="435" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/b352cc9a-1e73-46fc-9b1b-36e5de1fe5de">
+
+For some reason, it does not know the name of the server
+
+ping ina.local worked
+
+### Joining WKS01 to your new domain
+
+settings>change workgroup name
 
 
 
