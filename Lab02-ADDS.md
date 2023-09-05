@@ -123,6 +123,7 @@ I forgot to add the A record for both the firewall and the AD
 
 ## Explore Active Directory and DNS, and a number related tech/terms.
 
+active directory stores information about objects and makes them easier for administrators to find
 ### **Records**
 
 DNS records are created and stored in the zone file
