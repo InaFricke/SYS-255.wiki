@@ -117,6 +117,8 @@ settings>change workgroup name
 
 WKS01 said server unknown After a quick Google search I believe it was because I configured the reverse lookup zone incorrectly. There was know IP adress configured so I entered 10.0.5.2
 
+did not fix it
+
 
 
 
