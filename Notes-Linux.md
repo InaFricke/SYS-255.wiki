@@ -1,3 +1,5 @@
 # Linux
 
-Kali offensive cyber
+Kali used for offensive cyber
+
+Eastmans Favorite site: https://distrowatch.com/
