@@ -19,8 +19,5 @@ edit hostname (dhcp01-ina)
 
 ### Commands
 ![image](https://github.com/InaFricke/SYS-255/assets/112408740/a4054dc4-cbc4-4c1f-9174-509c05b06c2d)
-usermoad
-useradd 
 
-passwd
 
