@@ -6,6 +6,10 @@ URL for vSphere once on Champlain Network: [https://vcenter02.cyber.local](https
 
 # PW
 
+Admin from Lab 1
 
+ina.fricke
+
+H****S**11
 # Commands
 
