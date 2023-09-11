@@ -16,3 +16,5 @@ rename computer
 firewall
 reverse lookup
 
+create new accout add to the wheel group and login back out
+
