@@ -14,3 +14,5 @@ cable it
 point it to the DNS server 10.0.5.5
 rename computer
 firewall
+reverse lookup
+
