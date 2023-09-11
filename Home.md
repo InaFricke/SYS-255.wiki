@@ -2,4 +2,4 @@
 * [[ Lab 01 ]]
 * [[ Notes 9-4-2023 ]]
 
-* [[ Lab 02 ADDS ]]
+* [[ Lab02 ADDS ]]
