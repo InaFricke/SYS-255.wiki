@@ -6,22 +6,18 @@ URL for vSphere once on Champlain Network: [https://vcenter02.cyber.local](https
 
 # PW
 
-| Syntax      | Description |
+| Admin Lab 1   | AD WinSer | 
 | ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| ina.fricke    | Admin      |
+| H****S**11   | champlain google one   |
+
+| AD root  | AD WinSer | 
+| ----------- | ----------- |
+| ina.local   | ina.fricke-adm     |
+| DSRM password: My Champlain Google +DSRM   |  H****S**11   |
 
 
-Admin from Lab 1
-
-ina.fricke
-
-H****S**11
-
-AD
- 
-Admin PW: champlain google one
-
+ ina.fricke H****S**22
 
 
 # Commands
