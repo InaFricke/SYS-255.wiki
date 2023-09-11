@@ -2,4 +2,15 @@
 
 Kali used for offensive cyber
 
-Eastmans Favorite site: https://distrowatch.com/
+Eastman's Favorite site: https://distrowatch.com/
+
+
+
+Plug in the network adapter
+Network IP for the adapter 10.0.5.?
+subnet mask
+gateway 
+cable it
+point it to the DNS server 10.0.5.5
+rename computer
+firewall
