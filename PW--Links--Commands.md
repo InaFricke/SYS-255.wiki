@@ -16,8 +16,10 @@ URL for vSphere once on Champlain Network: [https://vcenter02.cyber.local](https
 | ina.local   | ina.fricke-adm  | ina.fricke |
 | DSRM password: My Champlain Google +DSRM   |  H****S**11   | H****S**22 |
 
-
+h
 
 
 # Commands
+
+systemctl restart networksy
 
