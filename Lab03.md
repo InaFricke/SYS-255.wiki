@@ -24,3 +24,7 @@ edit hostname (dhcp01-ina)
 
 Username: ina
 PW: H****S****
+
+### File setup
+<img width="625" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/e730c2d3-4946-4327-8161-d5de61e890a0">
+
