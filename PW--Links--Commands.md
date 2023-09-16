@@ -31,11 +31,7 @@ Navigate up to the parent directory using a relative cd .. command. It is relati
 long listing of files and directories with ls -l. |  ls -l
 show the manual page indicating what each directory in the file hierarchy is used for.  man hier.  Read the description of the first level directories. |  man hier
 Use the "tilde" shortcut to go to the home directory ~ |   ~
-Create and navigate to a directory called sys255 in your home directory |  
-
-mkdir ____
-
-cd ___ /
+Create and navigate to a directory called sys255 in your home directory |  mkdir ____          cd ___ /
 
 Elevate privileges using the sudo command.  This will only work if you set your named user to be an administrator.  The sudo command run this way will execute a single command as a privileged user then drop you back down to normal permissions. |  
 
