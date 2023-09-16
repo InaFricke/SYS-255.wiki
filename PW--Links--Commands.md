@@ -22,14 +22,12 @@ h
 # Commands
 
 Linux
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-c580d42c-7fff-6b11-232f-9bb3e1bd35d4"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Show the present working directory |  
+
+Show the present working directory |  PWD
 -- | --
-Navigate up to the /home directory and list the contents |  
-Navigate up to the parent directory using a relative cd .. command. It is relative to where you are in the directory structure. |  
+Navigate up to the /home directory and list the contents |  xlm bp
+Navigate up to the parent directory using a relative cd .. command. It is relative to where you are in the directory structure. |  spdkmv
 long listing of files and directories with ls -l. |  
 show the manual page indicating what each directory in the file hierarchy is used for.  man hier.  Read the description of the first level directories. |  
 Use the "tilde" shortcut to go to the home directory ~ |  
