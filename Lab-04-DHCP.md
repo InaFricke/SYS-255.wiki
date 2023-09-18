@@ -40,3 +40,32 @@ esc to get out of it
 
 8.  `systemctl status dhcpd`
 
+# Enabling the service to start at boot.
+
+Forgetting to enable a service to start on boot will cause the service to fail when the system is rebooted.  Remember this if a service worked fine one day and does not after a reboot.  
+
+1. `systemctl enable dhcpd`
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/e2e2ba59-edd6-43ea-8f3a-c1c3a4cb17bd)
+
+# Configuring the Firewall to allow incoming DHCP requests
+
+The default configuration on CentOS is to enable the firewall and allow both ICMP and SSH requests in.  The DHCP server will not work until we enable the firewall.  We will be using firewalld and the firewall-cmd utility to make this happen.  The “firewall-cmd --list-all” option shows the default firewall that allows dhcpv6-client (not to be confused with dhcp server) and ssh.  We will add the dhcp service (as opposed to its ports).
+
+The following syntax adds the ports associated with dhcp permanently.  The --permanent flag is important.  If you fail to add this, the next time you reboot, your changes will be lost.  Make sure you reload the firewall to invoke the change.  List all the rules and make sure your dhcp service has been added.
+
+1. ![image](https://github.com/InaFricke/SYS-255/assets/112408740/09c54b4a-3dba-4528-a97a-6f3143d7a972)
+
+2. `exit`
+
+3. `exit`
+
+# Windows 10 DHCP Client
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/311ec8a4-1fd6-4d6e-a0bc-9665319bebd2)
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/30276371-8544-47f7-a603-efee6dacf77b)
+
+# Deliverable 1
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/c3f9b5f3-7cc9-44e9-914e-2acac6e7e2ea)
+
+
