@@ -18,3 +18,9 @@ reverse lookup
 
 create new accout add to the wheel group and login back out
 
+
+ / root directory
+~ home directory 
+At all other points dont use the / unless for an absolute path
+
+
