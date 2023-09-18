@@ -29,3 +29,14 @@ esc to get out of it
 
 3. 
 ![image](https://github.com/InaFricke/SYS-255/assets/112408740/77b5fbe4-9ee7-4d89-8312-a4fcff1e7cda)
+
+4. esc
+
+5. `:wq`
+
+6. `cat /etc/ dhcp/dhcp.conf` file path to check
+
+7. `systemctl start dhcpd`
+
+8.  `systemctl status dhcpd`
+
