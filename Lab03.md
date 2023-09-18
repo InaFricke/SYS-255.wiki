@@ -1,3 +1,6 @@
+
+In your own words, please list out the process for setting a static IP address on CentOS Linux  (you did this in the lab and it is documented in the video and the wiki links)  Provide a link to your tech journal article.
+
 # 
 
 Switch network adapter to LAN was previously set to WAN
