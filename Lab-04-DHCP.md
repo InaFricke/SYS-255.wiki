@@ -65,7 +65,33 @@ The following syntax adds the ports associated with dhcp permanently.  The --per
 
 ![image](https://github.com/InaFricke/SYS-255/assets/112408740/30276371-8544-47f7-a603-efee6dacf77b)
 
-# Deliverable 1
+# Deliverable 1 (WKS01 ipconfig/all)
 ![image](https://github.com/InaFricke/SYS-255/assets/112408740/c3f9b5f3-7cc9-44e9-914e-2acac6e7e2ea)
 
+
+I could not get grep and filter to work
+
+<img width="521" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/cb88c527-a30b-4cb2-b0e2-0c8e6800a8ae">
+
+# Deliverable 2
+
+`dhcp01`: find the DHCP log associated with wks01's request for DHCP information
+
+`sudo` = raises our privileges because /var/log/messages is owned by the root user.
+
+`cat` = writes the file /var/log/messages to the screen\
+
+`|` = Called ‘pipe’, & sends the output of the previous command to the next commandgrep 
+
+wks01-yourname = filters input for the string ‘wks01-yourname’.
+
+the command failed and I was only able to use `sudo cat /var/log/messages`
+
+# Wireshark
+
+`ipconfig /release`
+
+`ipconfig /renew`
+
+<img width="663" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/19a0730e-26b1-4e94-bfb0-201e80e8fd72">
 
