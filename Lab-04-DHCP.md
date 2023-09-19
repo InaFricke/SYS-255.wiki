@@ -97,3 +97,6 @@ the command failed and I was only able to use `sudo cat /var/log/messages`
 
 <img width="663" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/19a0730e-26b1-4e94-bfb0-201e80e8fd72">
 
+<img width="342" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/fea79f4d-c33b-4b92-9589-294460f0cdd3">
+
+
