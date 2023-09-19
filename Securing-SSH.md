@@ -1,0 +1,16 @@
+# Vi
+
+1. login to dhcp01
+
+2. enter sudo and PW
+
+3. `vi /etc/ssh/sshd_config`
+
+4. press I to type
+
+<img width="105" alt="image" src="https://github.com/InaFricke/SYS-
+255/assets/112408740/c2a41af3-4eae-4817-9910-908d7c8e34a6">
+
+5. esc
+
+6. : wq
