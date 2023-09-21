@@ -22,3 +22,6 @@
 8. attempt ssh on wks01 3 times with r
 
 `ssh root@dhcp01-ina`
+
+<img width="745" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/6f32207c-96ba-4ce9-bd10-e9be718f0408">
+
