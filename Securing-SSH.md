@@ -11,6 +11,14 @@
 <img width="105" alt="image" src="https://github.com/InaFricke/SYS-
 255/assets/112408740/c2a41af3-4eae-4817-9910-908d7c8e34a6">
 
-5. esc
+5. delete the # to uncomment it
+
+7. esc
 
 6. : wq
+
+7.` sudo systemctl restart sshd`
+
+8. attempt ssh on wks01 3 times 
+
+`ssh dhcp01-ina`
