@@ -25,4 +25,4 @@ passwd Bob #32Railroad
 
 to make marketing and management directories
 
-7. `usermod -aG Bob`
+7. `usermod -aG marketing Bob`
