@@ -19,6 +19,6 @@
 
 7.` sudo systemctl restart sshd`
 
-8. attempt ssh on wks01 3 times 
+8. attempt ssh on wks01 3 times with r
 
-`ssh dhcp01-ina`
+`ssh root@dhcp01-ina`
