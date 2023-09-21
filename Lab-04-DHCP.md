@@ -99,6 +99,11 @@ the command failed and I was only able to use `sudo cat /var/log/messages`
 
 # Default lease time
 
+`vi /etc/dhcp/dhcpd.conf`
+
+
+`sudo systemctl restart dhcpd`
+
 <img width="342" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/fea79f4d-c33b-4b92-9589-294460f0cdd3">
 
 <img width="924" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/be69b7fe-4644-4eae-aae2-0717fe9ea8f1">
