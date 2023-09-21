@@ -97,6 +97,12 @@ the command failed and I was only able to use `sudo cat /var/log/messages`
 
 <img width="663" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/19a0730e-26b1-4e94-bfb0-201e80e8fd72">
 
+# Default lease time
+
 <img width="342" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/fea79f4d-c33b-4b92-9589-294460f0cdd3">
+
+<img width="924" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/be69b7fe-4644-4eae-aae2-0717fe9ea8f1">
+
+<img width="756" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/f349bf8c-9f91-4280-8964-0049d6def811">
 
 
