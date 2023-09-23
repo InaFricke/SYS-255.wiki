@@ -11,6 +11,9 @@
 <img width="105" alt="image" src="https://github.com/InaFricke/SYS-
 255/assets/112408740/c2a41af3-4eae-4817-9910-908d7c8e34a6">
 
+<img width="198" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/0511e701-7618-46bf-9396-c50d42b1911d">
+switch to no
+
 5. delete the # to uncomment it
 
 7. esc
