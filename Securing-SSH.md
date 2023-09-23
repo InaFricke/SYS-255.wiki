@@ -8,11 +8,11 @@
 
 4. press I to type
 
-<img width="105" alt="image" src="https://github.com/InaFricke/SYS-
-255/assets/112408740/c2a41af3-4eae-4817-9910-908d7c8e34a6">
 
 <img width="198" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/0511e701-7618-46bf-9396-c50d42b1911d">
-switch to no
+
+
+switch yes to no
 
 5. delete the # to uncomment it
 
@@ -20,9 +20,12 @@ switch to no
 
 6. : wq
 
-7.` sudo systemctl restart sshd`
+w= writes it
+q= quits vi
 
-8. attempt ssh on wks01 3 times with r
+7. run ` sudo systemctl restart sshd`
+
+8. attempt ssh on wks01 3 times as root to test
 
 `ssh root@dhcp01-ina`
 
