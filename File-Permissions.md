@@ -81,3 +81,12 @@ I tried to change Fred's permissions and messed up.
 
 this did not do what I wanted it to do.
 
+10. Create bobreview.txt
+
+`cd /management`
+
+`touch bobreview.txt`
+
+`sudo chmod uo-rwx bobreview.txt`
+
+`sudo chmod uo-rwx /management`
