@@ -10,9 +10,9 @@ passwd Bob #32Railroad
 
 3. Ls /home to check they were added
 
-<img width="192" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/b88aebe3-8ebe-4086-92f5-3fb52f490cd8">
-
 4. to view directory permissions
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/167b8455-2553-40d3-9a79-f8ed42ad6344)
 
 `ls -ld /home/alice`
 
