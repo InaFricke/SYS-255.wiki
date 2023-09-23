@@ -32,7 +32,7 @@ to look at the root of the file system and check for directories
 6. add marketing and management
 
 `sudo groupadd marketing`
-`sudo groupadd managment`
+`sudo groupadd management`
 
 
 
@@ -42,5 +42,42 @@ to look at the root of the file system and check for directories
 
 `usermod -aG marketing Fred`
 
-`usermod -aG managment Alice`
+`usermod -aG management Alice`
+
+8. create new file in marketing
+
+`cd /marketing`
+
+to enter the directory I want it in
+
+`touch newproducts.txt`
+
+to create the file
+
+`ls`
+
+to check it has been created
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/970056ca-144d-449e-b36b-f70225cb0439)
+
+9. changing access
+
+`chmod uo-rwx newproducts.txt`
+
+`chmod g+rwx newproducts.txt`
+
+`ls -l`
+
+to check 
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/18f88435-c387-41bb-8bc2-193a2ffb63f0)
+
+resource: https://www.pluralsight.com/blog/it-ops/linux-file-permissions
+
+I tried to change Fred's permissions and messed up. 
+
+`sudo chown Fred newproducts.txt`
+`sudo chmod 660 newproducts.txt`
+
+this did not do what I wanted it to do.
 
