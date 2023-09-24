@@ -90,3 +90,13 @@ this did not do what I wanted it to do.
 `sudo chmod uo-rwx bobreview.txt`
 
 `sudo chmod uo-rwx /management`
+
+
+***
+
+# Day 2
+
+`su - Alice`
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/7d542efd-376e-4e9e-9d3e-6aeea0ad6f12)
+
