@@ -1,4 +1,4 @@
-Deliverable 5. Tech Journal Entry - Explore 3 other items related to DHCP, and dig into their related Wireshark captured packets.
+
 
 # SSH
 1. `ssh ina@dhcp01-ina`
@@ -25,16 +25,14 @@ Deliverable 5. Tech Journal Entry - Explore 3 other items related to DHCP, and d
 
 2. `vi /etc/ dhcp/dhcp.conf`
 
-press i to start typing 
-
-esc to get out of it
+press `i` to start typing `esc` to get out of it
 
 3. 
 ![image](https://github.com/InaFricke/SYS-255/assets/112408740/77b5fbe4-9ee7-4d89-8312-a4fcff1e7cda)
 
-4. esc
+4. to fully exit hit **esc** then `:` to start typing `w` to write the contents to the file and `q` to quit
 
-5. `:wq`
+`:wq`
 
 6. `cat /etc/ dhcp/dhcp.conf` file path to check
 
@@ -75,7 +73,7 @@ I could not get grep and filter to work
 
 <img width="521" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/cb88c527-a30b-4cb2-b0e2-0c8e6800a8ae">
 
-# Deliverable 2
+#  DHCP log associated  request for DHCP information
 
 `dhcp01`: find the DHCP log associated with wks01's request for DHCP information
 
