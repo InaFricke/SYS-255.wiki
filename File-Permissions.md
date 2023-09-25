@@ -132,3 +132,22 @@ cleaning everything up to try agian
 
 `usermod -aG management Alice`
 
+
+***
+
+
+# Fresh Try
+
+`cd / `
+
+in root `mkdir /management` `mkdir /marketing`
+
+in root `groupadd Management` `groupadd Marketing`
+
+in root `usermod -aG Management Alice` `usermod -aG Marketing Bob` `usermod -aG Marketing Fred`
+
+in root `chgrp management /management` `chgrp marketing /marketing`
+
+
+
+
