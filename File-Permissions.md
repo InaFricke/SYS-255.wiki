@@ -114,3 +114,21 @@ how is this possible
 man chown u or u:g
 
 `chown`
+
+cleaning everything up to try agian
+`rmdir Marketing`
+`rmdir Management`
+
+
+***
+
+`su Alice`
+
+`mkdir Management`
+
+`groupadd Management`
+
+`exit`
+
+`usermod -aG management Alice`
+
