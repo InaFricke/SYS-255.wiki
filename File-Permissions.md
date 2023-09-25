@@ -1,4 +1,4 @@
-# When In Doubt PWD
+# When In Doubt PWD (cd ..)
 
 # Linux File Permissions  
 
