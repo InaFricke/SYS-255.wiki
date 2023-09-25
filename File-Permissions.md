@@ -148,6 +148,25 @@ in root `usermod -aG Management Alice` `usermod -aG Marketing Bob` `usermod -aG 
 
 in root `chgrp management /management` `chgrp marketing /marketing`
 
+in root `chgrp management /management/bobreview.txt`
+
+in root `chown Alice /management/bobreview.txt`
+
+in root `chmod u+rw /management/bobreview.txt `
+
+`ls -la /management`
+
+`chgrp marketing /marketing/newproducts.txt`
+
+`chown Fred /marketing/newproducts.txt`
+
+`chmod u+rw /marketing/newproducts.txt`
+
+`chmod g-w /marketing/newproducts.txt`
+
+
+
+
 
 
 
