@@ -100,3 +100,17 @@ this did not do what I wanted it to do.
 
 ![image](https://github.com/InaFricke/SYS-255/assets/112408740/7d542efd-376e-4e9e-9d3e-6aeea0ad6f12)
 
+how is this possible
+
+<img width="440" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/6f4f4c0e-3e23-4450-a3cf-3d8c5e5fe732">
+
+
+<img width="382" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/20a3e8a4-12e7-4ffd-b0f3-ac3afc537fc2">
+
+***
+
+# Day 3
+
+man chown u or u:g
+
+`chown`
