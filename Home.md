@@ -22,6 +22,6 @@
 
 * [[ File permissions ]]
 
-* [[ Notes Linux ]]
+* [[ Plan for next week’s assessment ]]
 
 * [[ Notes 9-4-2023 ]]
