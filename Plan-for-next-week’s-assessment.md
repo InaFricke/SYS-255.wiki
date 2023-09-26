@@ -1,3 +1,6 @@
+# Detailed plan for next week’s assessment
+
+
 # Linux
 
 Kali used for offensive cyber
