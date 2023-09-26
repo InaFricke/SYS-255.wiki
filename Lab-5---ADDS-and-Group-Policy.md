@@ -77,6 +77,10 @@ Unlike User policies that are associated with the logged on user, Computer polic
 
 DisableLastLogin
 
+2. 
+The Security Filter on this policy should be applied to Domain Computers (remove Authenticated Users)
+
+3. edit the policy so that the "Do not display last user name" is enabled.
 
 
 
