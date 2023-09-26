@@ -11,7 +11,7 @@
 
 * [[ Lab03 ]]
 
-* [[ Lab04 DHCP ]]
+* [[ Lab 04 DHCP ]]
 
 * [[ Lab 5 - ADDS and Group Policy ]]
 
