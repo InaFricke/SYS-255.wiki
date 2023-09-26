@@ -2,13 +2,26 @@
 
 * [[ PW/ Links/ Commands ]]
 
+***
+
+
 * [[ Lab 01 ]]
 
 * [[ Lab02 ADDS ]]
 
 * [[ Lab03 ]]
 
-* [[ Notes Linux ]]
+* [[ Lab04 DHCP ]]
 
+* [[ Lab 5 - ADDS and Group Policy ]]
+
+
+***
+
+* [[ Securing SSH ]]
+
+* [[ File permissions ]]
+
+* [[ Notes Linux ]]
 
 * [[ Notes 9-4-2023 ]]
