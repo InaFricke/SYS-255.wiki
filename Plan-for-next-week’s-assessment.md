@@ -8,7 +8,8 @@ AD
 
 WAN IP 10.0.17.103
 
-
+google doc of notes from meeting w Eastman
+https://docs.google.com/document/d/1-XTLDMcQdzc0uFB0LZB79n00TM6nb9vkxSPSoD2I6mY/edit
 
 
 
