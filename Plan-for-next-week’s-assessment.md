@@ -1,6 +1,7 @@
 # Detailed plan for next week’s assessment
 
-Deliverable 4: For your Tech Journal Entry - Create a detailed plan of how to prepare for next week’s assessment. This plan should include a Current Network Diagram (example tool: https://app.diagrams.net) containing at least devices, hostnames, IPs, services, and “cabling”.
+<img width="305" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/183a94a6-fe5d-48ad-8812-80095bbdec69">
+
 
 WAN IP 10.0.17.103
 
