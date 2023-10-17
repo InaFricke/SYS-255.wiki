@@ -118,4 +118,20 @@ the File Server
 
 3. to check select (dashboard > File and storage services > right click on FS01 and select File Server Resource Manager)
 
+4. Go to file and storage services in the server manager > select shares > right click `New share...`
+
+6. Choose the SMB Quick Share option.
+
+7. Choose the fs01 server, and leave the Select by volume options alone.
+
+<img width="662" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/9e5417ff-fdde-45df-98f1-84b449f16483">
+
+8. Name it `Sales` save the paths
+
+<img width="148" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/f2abedfe-eca4-4e56-985b-497c934c549a">
+
+9. 
+
+
+
 
