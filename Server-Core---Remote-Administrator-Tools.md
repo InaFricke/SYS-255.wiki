@@ -161,7 +161,7 @@ Confirm that it is link enabled.
 Labled SaleShare
 
 
-
+https://www.windows-active-directory.com/how-to-map-network-drives-with-group-policy.html
 
 
 
