@@ -130,9 +130,37 @@ the File Server
 
 <img width="148" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/f2abedfe-eca4-4e56-985b-497c934c549a">
 
-9. In the wizard alter the permissions
+9. Within the wizard alter the permissions
 
 <img width="435" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/6d7589a8-d96b-45bb-a6e3-3ca9c4a2404b">
+
+### Check Alice's access by typing `\\FS01-INA\Sale`
+Check Alice
+<img width="342" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/7b02b94f-43c5-46ed-8be3-237f2e38fe5e">
+
+Check Bob
+<img width="636" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/8c6aaf42-76ef-4d35-a35a-781e2ca54450">
+
+### Create a Group Policy to Map the S:\ drive to the \\FS01\Sales share for all users in the the Sales-Users group, and then document this process in your tech-journal.
+
+1. And in the windows, active directory, navigate to tools > Group policy management > Then under the ina dot local domain. right click and Select `create Create a new group policy object in this domain and link it here...`.
+
+Confirm that it is link enabled.
+
+2. Under the newly created GPO Insecurity filtering add the `Sales-Users group`. Remove all others I added admin access as a precaution.
+
+3. Once created, right click and select edit.
+
+<img width="637" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/75762001-4a38-4f42-a822-9195d3b10861">
+
+4. Click User configuration > Preferences > window settings > Right click on Drive Maps > New > Mapped Drives. 
+<img width="467" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/abdc2395-9b53-4fb4-83b7-11cc987d1457">
+
+5. 
+<img width="298" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/17f60038-57fd-470b-a03f-6dac0884c9e7">
+Labled SaleShare
+
+
 
 
 
