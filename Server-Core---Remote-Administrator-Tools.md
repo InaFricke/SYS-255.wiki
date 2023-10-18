@@ -126,11 +126,14 @@ the File Server
 
 <img width="662" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/9e5417ff-fdde-45df-98f1-84b449f16483">
 
-8. Name it `Sales` save the paths
+8. Name it `Sale` save the paths
 
 <img width="148" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/f2abedfe-eca4-4e56-985b-497c934c549a">
 
-9. 
+9. In the wizard alter the permissions
+
+<img width="435" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/6d7589a8-d96b-45bb-a6e3-3ca9c4a2404b">
+
 
 
 
