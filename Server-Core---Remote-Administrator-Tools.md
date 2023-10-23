@@ -163,6 +163,8 @@ Labled SaleShare
 
 https://www.windows-active-directory.com/how-to-map-network-drives-with-group-policy.html
 
+https://activedirectorypro.com/map-network-drives-with-group-policy/
+
 # Attempt 2
 
 1. 
@@ -178,6 +180,9 @@ remove all others
 
 3. 
 <img width="658" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/6c5ebc4f-8511-4751-a613-1bfc88545bc3">
+
+***
+
 
 # Attempt 3
 
