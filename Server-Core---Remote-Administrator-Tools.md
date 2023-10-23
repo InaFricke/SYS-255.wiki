@@ -170,6 +170,13 @@ https://www.windows-active-directory.com/how-to-map-network-drives-with-group-po
 
 within the SYS255 folder create a GPO titled Sales Mapped Drive
 
+2. Security filtering
+
+add Sales-Users
+
+remove all others
+
+3. 
 
 
 
