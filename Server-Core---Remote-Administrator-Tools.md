@@ -179,6 +179,12 @@ remove all others
 3. 
 <img width="658" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/6c5ebc4f-8511-4751-a613-1bfc88545bc3">
 
+# Attempt 3
+
+1. 
+<img width="510" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/a875ec27-f9db-4d14-b98c-062c5e2a56b0">
+
+within the users OU
 
 ## Fix APIPA addressing
 
