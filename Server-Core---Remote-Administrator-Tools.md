@@ -196,6 +196,8 @@ Set the drive path to
 
 <img width="452" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/ad400b59-81a4-435c-acf7-0ceb70cab564">
 
+<img width="301" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/01a50329-bceb-4220-bbd2-4fb75745e7f8">
+
 
 ## Fix APIPA addressing
 
