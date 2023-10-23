@@ -177,6 +177,8 @@ add Sales-Users
 remove all others
 
 3. 
+<img width="658" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/6c5ebc4f-8511-4751-a613-1bfc88545bc3">
+
 
 
 
