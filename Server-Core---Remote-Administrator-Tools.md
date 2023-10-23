@@ -163,6 +163,13 @@ Labled SaleShare
 
 https://www.windows-active-directory.com/how-to-map-network-drives-with-group-policy.html
 
+# Attempt 2
+
+1. 
+<img width="456" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/c6f318a6-f62b-43de-9b90-f12759d84d75">
+
+within the SYS255 folder create a GPO titled Sales Mapped Drive
+
 
 
 
