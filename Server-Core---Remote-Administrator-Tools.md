@@ -206,6 +206,6 @@ Set the drive path to
 
 ## Fix APIPA addressing
 
-Targeting
+I added a second network adapter and forgot to delete it
 
 
