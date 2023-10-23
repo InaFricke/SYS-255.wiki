@@ -186,6 +186,17 @@ remove all others
 
 within the users OU
 
+2. Within new drive properties
+
+Set Action to create
+
+Set the drive path to 
+
+<img width="307" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/422b8199-dbb3-40f2-b9ac-6d1b11a2df3d">
+
+<img width="452" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/ad400b59-81a4-435c-acf7-0ceb70cab564">
+
+
 ## Fix APIPA addressing
 
 Targeting
