@@ -24,7 +24,7 @@ In DHCP right click `fs01`
 
 New roles and features
 
-Put tools on AD you do not want roles just features
+You do not want roles just features, put the tools on AD.
 
 <img width="588" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/472b0561-2df2-4b7b-b74d-2baedbd6310d">
 
@@ -46,9 +46,11 @@ DHCP server tools
 
 <img width="258" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/d5091bb7-80ce-406a-bd40-8214aa890e17">
 
-4. Enter the IP of the router `10.0.5.2`
+4. Enter the IP of the router `10.0.5.2`unser Router (default gateway)
 
-? 
+5. Enter the DNS server address (10.0.5.6)
+
+I messed this up. and entered FSO1's address again instead.
 <img width="259" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/07c9213b-0261-40b0-8a1d-b414c3643b34">
 
 <img width="259" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/b829f27e-2544-4be4-9199-f0f9f5031e01">
