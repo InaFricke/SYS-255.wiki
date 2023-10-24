@@ -44,3 +44,37 @@ Hostname | web01-ina
 15. `exit`
 
 15. `systemctl restart network`
+
+# Named sudo user
+
+1. `useradd ina`
+
+2. `passwd ina`
+
+3. `usermod -aG wheel ina`
+
+# Dissable Root login for SSH
+
+2. enter sudo and PW
+
+3. `vi /etc/ssh/sshd_config`
+
+4. press I to type
+
+
+<img width="198" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/0511e701-7618-46bf-9396-c50d42b1911d">
+
+
+switch yes to no
+
+5. delete the # to uncomment it
+
+7. esc
+
+6. : wq
+
+w= writes it
+q= quits vi
+
+7. run ` sudo systemctl restart sshd`
+
