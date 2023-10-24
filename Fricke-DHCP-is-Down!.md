@@ -1,5 +1,7 @@
 # Assign Static IPs  to triage
 
+1. Assign a static IP to Alice
+
 # AD 
 
 1. Manage >  Add roles and features > Select FS01 as the server > Server roles `DHCP Server` > default > Confirm instillation selection `check restart if necessary ` > Install
@@ -53,4 +55,15 @@ DHCP server tools
 I messed this up. and entered FSO1's address again instead.
 <img width="259" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/07c9213b-0261-40b0-8a1d-b414c3643b34">
 
-<img width="259" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/b829f27e-2544-4be4-9199-f0f9f5031e01">
+Defaults on everything else
+
+Helpful youtube:
+
+https://www.youtube.com/watch?v=fUK6d3s1Im4
+
+Fix to my mistake: 
+
+https://docs.commscope.com/bundle/zd-10.4-userguide/page/GUID-E32DD5F6-961B-41B9-9401-F04C617B3DDA.html#:~:text=Right%2Dclick%20Scope%20Options%2C%20and,Scope%20Options%20dialog%20box%20appears.&text=In%20the%20IP%20address%20box,add%20the%20other%20DNS%20servers.
+
+# Screenshots of configs from WKS
+<img width="181" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/777a25c7-253d-41f4-bf3b-dca085a6e918">
