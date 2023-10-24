@@ -35,4 +35,20 @@ DHCP server tools
 
 <img width="207" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/3a70b9ee-1a5a-4f78-8634-34f21ccd7dbe">
 
+# DHCP configuration settings.
 
+1. 
+<img width="257" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/b177604e-6736-4b1f-ba3b-24914042ff1a">
+
+2. Defaults (here lease time can be adjusted)
+
+3. Configure DHCP options Select yes and configure them now
+
+<img width="258" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/d5091bb7-80ce-406a-bd40-8214aa890e17">
+
+4. Enter the IP of the router `10.0.5.2`
+
+? 
+<img width="259" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/07c9213b-0261-40b0-8a1d-b414c3643b34">
+
+<img width="259" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/b829f27e-2544-4be4-9199-f0f9f5031e01">
