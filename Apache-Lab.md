@@ -78,3 +78,23 @@ q= quits vi
 
 7. run ` sudo systemctl restart sshd`
 
+8. `systemctl restart sshd`
+
+# AD SSH
+
+1. `ssh ina@web01-ina`
+
+2. used my web01 password
+
+<img width="454" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/f5116525-afe2-460b-a64d-6c1eb4f12855">
+
+# Running Apache
+
+1. `sudo yum install httpd`
+
+2. wait for it to say complete
+
+3. 
+
+
+
