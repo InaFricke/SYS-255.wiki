@@ -100,7 +100,22 @@ q= quits vi
 
 `firewall-cmd --zone=public --add-port=443/tcp --permanent`
 
-4. 
+`sudo firewall-cmd --reload`
+
+Helpfull link:  https://docs.rackspace.com/docs/allow-web-traffic-in-a-firewalld-software-firewall
+
+<img width="264" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/75fbb9e5-0ca0-484b-ab51-66b5593f1a4c">
+
+4.
+
+`systemctl enable httpd`
+
+`systemctl start httpd`
+
+5. on WKS enter `web01-ina/` into google
+<img width="521" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/a8621ab1-2d49-40a8-8746-09c2dd0a2848">
+
+
 
 
 
