@@ -112,8 +112,50 @@ Helpfull link:  https://docs.rackspace.com/docs/allow-web-traffic-in-a-firewalld
 
 `systemctl start httpd`
 
+https://www.layerstack.com/resources/tutorials/Installing-Apache-server-on-Linux-Cloud-Servers
+
 5. on WKS enter `web01-ina/` into google
 <img width="521" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/a8621ab1-2d49-40a8-8746-09c2dd0a2848">
+
+6. 
+<img width="248" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/ea7b40ac-ee3e-4042-ac34-c3aae6571ffa">
+
+`sudo -i`
+`cd /etc/httpd/conf.d`
+`rm welcome.conf`
+
+7. 
+<img width="235" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/84a7137e-17ec-44ff-a53e-339a0a9eb117">
+
+8. 
+
+a. `i` to incert text
+
+b. `welcome to Ina's First Attempt`
+
+c. `esc` to exit incert
+
+d. `:wq` to save and quit
+
+# PHP
+
+1. `yum install -y php` 
+<img width="271" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/fffa1b47-cb08-464b-b1cd-3e899361c213">
+
+2. 
+`systemctl restart httpd`
+
+`systemctl status httpd`
+
+3. 
+from the HTML directory
+`vi index.php`
+
+4. `i` to insert
+
+5. 
+
+
 
 
 
