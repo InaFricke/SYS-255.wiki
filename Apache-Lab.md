@@ -94,7 +94,14 @@ q= quits vi
 
 2. wait for it to say complete
 
-3. 
+3. Add ports 80/tcp & 443/tcp or HTTP and HTTPS defined services to your firewall permanently
+
+`firewall-cmd --zone=public --add-port=80/tcp --permanent`
+
+`firewall-cmd --zone=public --add-port=443/tcp --permanent`
+
+4. 
+
 
 
 
