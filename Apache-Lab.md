@@ -153,7 +153,13 @@ from the HTML directory
 
 4. `i` to insert
 
-5. 
+5. enter the following
+
+<img width="304" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/1391aec0-3101-40a8-a58c-c549615d4ff5">
+
+6. on google enter web01-ina/index.php
+
+
 
 
 
