@@ -159,7 +159,26 @@ from the HTML directory
 
 6. on google enter web01-ina/index.php
 
+# Install realmd
 
+1. `date` to check they will merge well
+
+2. `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+
+# Join the domain
+
+1. 
+`realm join --user=ina.fricke-adm@ina.local ina.local`
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/b85d61c6-cb0a-45a0-9966-93e9c92356e8)
+
+2.
+`realm list`
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/2de5fbbf-9c5c-4310-a057-bf36306a7c30)
+
+3. Test by checking if a domain-joined user can SSH into web01
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/a1d2b3c7-e6f5-48d0-8f3a-8302b4cee51a)
 
 
 
