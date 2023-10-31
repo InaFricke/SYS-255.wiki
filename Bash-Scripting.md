@@ -58,6 +58,31 @@ run `bash info.sh`
 
 <img width="464" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/df9b217e-4c5d-4c76-843f-aa5140aff942">
 
+### Creating a script
+
+<img width="343" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/8efbe44b-1a49-4edf-9008-c8beec15e443">
+
+### Install tree
+
+`Sudo yum install tree`
+
+<img width="284" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/ee48ba73-cb4d-49db-b76a-269843650649">
+
+### Loop script
+
+`vi loop.sh`
+
+<img width="148" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/2a088b92-bea6-470f-8df1-1703a4bbe4b9">
+
+<img width="97" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/8089a51a-e61e-4f34-87f5-f7080feb7627">
+
+ #### the semicolons in the one liner are replaced by newlines in the script
+
+
+
+
+
+
 
 
 
