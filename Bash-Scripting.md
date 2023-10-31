@@ -76,8 +76,25 @@ run `bash info.sh`
 
 <img width="97" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/8089a51a-e61e-4f34-87f5-f7080feb7627">
 
- #### the semicolons in the one liner are replaced by newlines in the script
+ #### The semicolons in the one-liner are replaced by newlines in the script
 
+### Pingsweeper.sh
+
+<img width="106" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/daffa15b-e5e4-4ead-8fd6-042c8e8ac19d">
+
+switch to -c 1 (c2 was to long)
+
+<img width="104" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/5915202d-d81b-4222-adee-b9f9f281950e">
+
+Output:
+
+<img width="294" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/e3562a40-afa9-4423-b8ed-f9ac94722d6d">
+
+<img width="308" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/d7a4f51e-fb88-4815-a36f-5dcf446e5606">
+
+Source:
+
+https://linuxsecurityblog.com/2019/08/21/write-a-ping-sweeper-in-4-lines-of-bash/
 
 
 
