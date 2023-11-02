@@ -96,6 +96,33 @@ Source:
 
 https://linuxsecurityblog.com/2019/08/21/write-a-ping-sweeper-in-4-lines-of-bash/
 
+### nslu.sh
+
+`#` used to comment
+
+<img width="209" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/42ab594b-c7a3-49b9-8418-a2ab4e8f8549">
+
+
+<img width="317" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/c815a6f2-e20f-487e-b2da-e552a421f403">
+
+Seq is a command so it needs the $(a b c ) a is the starting number, b is the increment and c is the ending number. I removed the echo in front of nslookup because it was not running the actual command and just writing out the 4 IPs. 
+
+### psinput.sh
+
+<img width="387" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/27d0e08b-52ca-4574-a4ab-c5975515ac47">
+
+<img width="237" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/e94436a0-801b-47a0-b5e4-354cd2144594">
+
+The screenshot above shows a pingsweeper script that pings twice `-c 2`and asks for the last bracket of the IP you want to ping. `Forth` is the variable I set the value of the answer to. I set `forth` into the `ip` variable.
+
+### Nmap
+
+1. `sudo yum install nmap`
+
+2. `vi nmapinput.sh`
+
+
+
 
 
 
