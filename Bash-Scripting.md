@@ -126,6 +126,16 @@ The screenshot above shows a pingsweeper script that pings twice `-c 2`and asks 
 
 4. -F is the 
 
+5. 
+<img width="437" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/fc55dd68-3ac8-4acd-bd2e-074a220b54d8">
+
+6. 
+<img width="512" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/f324dc20-5ef9-4a26-8480-de3140d3fd37">
+
+7.
+ I had some trouble getting a definitive answer for nmap command switch parameters.  I believe a quick scan either uses - F or -sV. The screenshot below shows a quick nmap scan (-F) running on my 10.0.5.0/ 24 network. 
+
+
 
 
 
