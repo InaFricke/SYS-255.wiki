@@ -115,12 +115,16 @@ Seq is a command so it needs the $(a b c ) a is the starting number, b is the in
 
 The screenshot above shows a pingsweeper script that pings twice `-c 2`and asks for the last bracket of the IP you want to ping. `Forth` is the variable I set the value of the answer to. I set `forth` into the `ip` variable.
 
+
 ### Nmap
 
 1. `sudo yum install nmap`
 
 2. `vi nmapinput.sh`
 
+3. good list of Nmap parameter shttps://www.stationx.net/nmap-cheat-sheet/
+
+4. -F is the 
 
 
 
