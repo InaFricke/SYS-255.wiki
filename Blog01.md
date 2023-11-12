@@ -1,7 +1,9 @@
 # Setting Up Blog01
 
 
-link to lab: https://docs.google.com/document/d/1Yf4omb9Pmdcs3XWryZQOPSbHlOEanyYGunWBrC2tSd4/edit#heading=h.ok7cnz9eve7y
+link to lab: https://docs.google.com/document/d/1Yf4omb9Pmdcs3XWryZQOPSbHlOEanyYGunWBrC2tSd4/edit#heading=h.ok7cnz9eve7y\
+
+WordPress link: https://www.layerstack.com/resources/tutorials/Install-WordPress-on-Linux-Cloud-Servers
 
 
 Required |  Fill in
