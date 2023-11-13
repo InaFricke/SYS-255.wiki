@@ -5,6 +5,9 @@ link to lab: https://docs.google.com/document/d/1Yf4omb9Pmdcs3XWryZQOPSbHlOEanyY
 
 WordPress link: https://www.layerstack.com/resources/tutorials/Install-WordPress-on-Linux-Cloud-Servers
 
+https://www.dokuwiki.org/install:centos
+
+
 
 Required |  Fill in
 -- | --
