@@ -207,6 +207,11 @@ from the HTML directory
 ![image](https://github.com/InaFricke/SYS-255/assets/112408740/a1d2b3c7-e6f5-48d0-8f3a-8302b4cee51a)
 
 
+# Install WordPress
+
+1. `sudo yum install mysql`
+
+2. 
 
 
 
