@@ -8,13 +8,13 @@ WordPress link: https://www.layerstack.com/resources/tutorials/Install-WordPress
 
 Required |  Fill in
 -- | --
-IP Address and Netmask | 10.0.5.4/24
+IP Address and Netmask | 10.0.5.20/24
 Gateway |  10.0.5.2
 DNS | 10.0.5.6
 Search Domain | ina.local
 Hostname | blog01-ina
 
-
+Switch from WAN to LAN
 
 1. `ifconfig` to check for assigned IP
 
@@ -28,7 +28,7 @@ Hostname | blog01-ina
 
 6. `show` the configuration
 
-7. enter address including / notation subnet `10.0.5.4/24`
+7. enter address including / notation subnet `10.0.5.20/24`
 
 8. enter the  gateway (upstream) `10.0.5.2`
 
@@ -40,7 +40,8 @@ Hostname | blog01-ina
 
 12. select ok
 
-<img width="357" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/0110cace-6bb8-45b0-9a0e-ac19d660b767">
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/52ca3b53-83bf-4128-bbe0-f96851cca397)
 
 
 13. set system hostname `blog01-ina`
@@ -52,6 +53,9 @@ Hostname | blog01-ina
 15. `systemctl restart network`
 
 # Named sudo user
+
+
+root : 32Railroad!
 
 1. `useradd ina`
 
@@ -86,13 +90,19 @@ q= quits vi
 
 8. `systemctl restart sshd`
 
+# Update DNS
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/860f47f2-fb32-4260-8cbe-855ca7cb62e1)
+
+Make sure box is checked to update associated PTR record
+
 # AD SSH
 
 1. `ssh ina@blog01-ina`
 
-2. used my blog01 password
+2. used my blog01 password ina : 32!2003
 
-<img width="454" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/f5116525-afe2-460b-a64d-6c1eb4f12855">
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/9349503d-458f-47e0-86f2-1a43d59b0fb7)
 
 # Running Apache
 
@@ -110,7 +120,7 @@ q= quits vi
 
 Helpfull link:  https://docs.rackspace.com/docs/allow-web-traffic-in-a-firewalld-software-firewall
 
-<img width="264" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/75fbb9e5-0ca0-484b-ab51-66b5593f1a4c">
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/6e911302-e11d-4758-a75e-4b73f5e3d2b4)
 
 4.
 
@@ -121,7 +131,10 @@ Helpfull link:  https://docs.rackspace.com/docs/allow-web-traffic-in-a-firewalld
 https://www.layerstack.com/resources/tutorials/Installing-Apache-server-on-Linux-Cloud-Servers
 
 5. on WKS enter `blog01-ina/` into google
-<img width="521" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/a8621ab1-2d49-40a8-8746-09c2dd0a2848">
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/bc95738f-e677-4873-a193-7c65b77df249)
+
+### SKIP 
 
 6. 
 <img width="248" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/ea7b40ac-ee3e-4042-ac34-c3aae6571ffa">
@@ -143,16 +156,21 @@ c. `esc` to exit incert
 
 d. `:wq` to save and quit
 
+### SKIP END
+
 # PHP
 
-1. `yum install -y php` 
-<img width="271" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/fffa1b47-cb08-464b-b1cd-3e899361c213">
+1. `yum install -y php`
+ 
+This can be done from anywhere on blog01 I ran it from root
 
 2. 
 `systemctl restart httpd`
 
 `systemctl status httpd`
 
+
+### SKIP START
 3. 
 from the HTML directory
 `vi index.php`
@@ -164,6 +182,8 @@ from the HTML directory
 <img width="304" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/1391aec0-3101-40a8-a58c-c549615d4ff5">
 
 6. on google enter web01-ina/index.php
+
+### SKIP END
 
 # Install realmd
 
@@ -180,7 +200,7 @@ from the HTML directory
 2.
 `realm list`
 
-![image](https://github.com/InaFricke/SYS-255/assets/112408740/2de5fbbf-9c5c-4310-a057-bf36306a7c30)
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/be416997-4af4-4075-b78c-9c430134b9c6)
 
 3. Test by checking if a domain-joined user can SSH into web01
 
