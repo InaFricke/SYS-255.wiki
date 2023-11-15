@@ -48,6 +48,42 @@ The following screenshot further illustrates the object-oriented nature of Power
 Take the list of servers (servers.txt), and Powershell file(servers.ps1), you may wish to have windows explorer show file extensions.You will notice right away when executing the script via ./servers.ps1 that there is an error.  You have to configure windows to allow Powershell scripting.
 
 
+.\file.txt .\file.ps1
+
+<img width="554" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/2fac36ea-2e0d-4493-80fd-de047f191469">
+
+<img width="541" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/aea6dde9-b73c-4000-ad9d-12a97655b7a1">
+
+The Set-Execution-Context command shown above allows current users to run local scripts and digitally signed remote scripts.  This is analogous to chmod +x  on Linux for all the user's Powershell scripts.
+
+<img width="286" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/0225a082-3c69-4f2e-82af-caed8caea870">
+
+### Parameters
+
+The script, as created, has a flaw in that the path and file name of the servers.txt file are "hard-coded", as opposed to being dynamically passed in as a parameter.  Take a look at the following program, and then extend servers.ps1 to accept a file path as a parameter.
+
+<img width="402" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/146dd1e4-b685-4199-aa6c-ec59e92f0d7e">
+
+<img width="464" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/bfb54a58-1c16-4b11-8d60-c823c9bab235">
+
+### Remote Powershell
+
+Move over to your AD Server (Windows Server) and open up a Powershell prompt.  Though Windows does not natively support SSH for remote access, Powershell can be invoked remotely using PSSession.  Refer to the following screenshot.
 
 
+<img width="499" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/bdbc03ca-81f3-47f7-998c-bdad20a05f2e">
 
+
+The following command shows how one can just launch a command remotely without having an interactive session. 
+
+<img width="499" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/15169189-a109-4db6-8a30-5ca0c505a6b1">
+
+### Using Powershell on AD, figure out how to add a single user to Active Directory, and then how to add that user to a domain group that you create.
+
+https://blog.netwrix.com/2018/06/07/how-to-create-new-active-directory-users-with-powershell/
+
+https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps
+ 
+`New-ADUser "Shawn S"`
+
+`Get-ADUser "Shawn S"`
