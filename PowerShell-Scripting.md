@@ -83,7 +83,15 @@ The following command shows how one can just launch a command remotely without h
 https://blog.netwrix.com/2018/06/07/how-to-create-new-active-directory-users-with-powershell/
 
 https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps
+
+https://stackoverflow.com/questions/5072996/how-to-get-all-groups-that-a-user-is-a-member-of
  
 `New-ADUser "Shawn S"`
 
 `Get-ADUser "Shawn S"`
+
+`New-ADGroup "Sleuths"`
+
+`Get-ADGroup "Sleuths"`
+
+`Get-ADGroupMember "Sleuths"`
