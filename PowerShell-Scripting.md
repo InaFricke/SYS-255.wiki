@@ -94,4 +94,18 @@ https://stackoverflow.com/questions/5072996/how-to-get-all-groups-that-a-user-is
 
 `Get-ADGroup "Sleuths"`
 
+`Add-ADGroupMember -Identity "Sleuths" -Members "Shawn S"`
+
 `Get-ADGroupMember "Sleuths"`
+
+### PS-Remoting Fail / Solution
+
+1. The following command needs to be run on both computers. On the workstation log into Powershell as an administrator.
+
+<img width="267" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/28d997c0-f8e0-4a6a-9de6-73a732452185">
+
+<img width="389" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/77b8851f-1c15-4c4e-a92d-4544adbc0b49">
+
+
+https://stackoverflow.com/questions/42384177/allowing-winrm-in-the-windows-firewall
+
