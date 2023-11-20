@@ -2,4 +2,72 @@
 
 ### Initial set up
 
-# Switch from WAN to LAN
+10.0.5.70 (hostname: clone1)
+
+10.0.5.71 (hostname: clone2)
+
+10.0.5.72 (hostname: clone3)
+
+<html>
+<body>
+<!--StartFragment-->
+Required | Fill in
+-- | --
+IP Address and Netmask | 10.0.5.?/24
+Gateway | 10.0.5.2
+DNS | 10.0.5.6
+Search Domain | ina.local
+
+<!--EndFragment-->
+</body>
+</html>
+
+Follow the steps in Blog-01 lab instructions.
+
+1. Switch from WAN to LAN
+2. `systemctl restart network`
+3. `useradd ina`
+4. `passwd ina` (pass)
+5. `usermod -aG wheel ina`
+6. add A records and check "Create associated PTR"
+<img width="393" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/ec906885-6eda-45c5-addc-d0376c4472eb">
+
+Check to make sure they work.
+
+`whoami; hostname; hostname -i; nslookup ad02-ina | grep -i name; ping -c1 ad02-ina | grep "packets transmitted"`
+
+### PSSH
+
+on clone1 install 
+
+pssh
+
+epel-release (
+
+
+1. `sudo yum install epel-release`
+
+We are going to use a different authentication technique for SSH.  We will create an [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) public and private key-pair, with the private key protected by a passphrase.  Make sure to use the default key names (id_rsa.pub and id_rsa).
+
+<img width="544" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/25c7ca55-fc6f-423a-89b0-344b0f87196c">
+
+`ssh ina@clone1`
+
+`ssh-keygen`
+
+PW `Roxirules`
+
+Push the public component of this keypair (id_rsa.pub) to our accounts on clone2 and clone3.
+
+logged in as clone1
+
+`ls -l .ssh/`
+
+`ssh-copy-id ina@clone2`
+
+<img width="529" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/a9f8a174-a09f-4c69-9589-64106ee0889d">
+
+
+
+
+
