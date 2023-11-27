@@ -146,4 +146,13 @@ the /etc/passwd file is readable by everyone and the /etc/shadow file (which con
 
 ![image](https://github.com/InaFricke/SYS-255/assets/112408740/767c928d-ef64-4cd7-a375-3f34947e1d96)
 
+### Add port to firewall using ansible
+
+1. `ansible all -b -i host_file.txt -a "firewall-cmd --zone=public --add-port=3333/tcp --permanent"`
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/71146575-8b29-4ecc-b6c9-2b7cb46d0d09)
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/e4dd23cf-ac7a-44ab-80c8-f1c2672dda56)
+
+2. 
+
 
