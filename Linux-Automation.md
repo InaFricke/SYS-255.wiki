@@ -96,11 +96,54 @@ delete the `#`
 
 ### PSSH
 
+run key 
 
 1. `sudo yum install pssh`
+
+sudo is important
 
 2. `vim host_file.txt`
 
 ina@10.0.5.71
 
 ina@10.0.5.72
+
+Helpfull: https://www.golinuxcloud.com/pssh-commands-parallel-ssh-linux-examples/#1_Pass_list_of_hosts_using_a_file
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/d29f1207-0005-4553-b797-6583494e7b38)
+
+`-i` inline displaying inline standard output & errors as each host completes
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/1fd5b505-6b6e-4bff-8d3d-b625ba0c5cae)
+
+
+`pssh -i -h host_file.txt sudo yum install tree`
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/5c53b4f2-e48b-4fb3-ab52-96a73e718737)
+
+`pssh -i -h host_file.txt command`
+
+### Ansible
+
+Install the ansible package using yum on just clone1.  Once installed, conduct the following test that walks through all hosts in your hosts file, and runs a module called ping against them. 
+
+1. `sudo yum install ansible`
+
+2. `ansible all -i host_file.txt -m ping`
+
+3. 
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/0fb6b57c-a86f-43a0-af7b-7972917f7449)
+
+## Ansible and sudo
+
+the /etc/passwd file is readable by everyone and the /etc/shadow file (which contains hashed passwords) is only readable by root.  Notice the success on tailing the /etc/passwd file and subsequent failure on /etc/shadow.  This is resolved by telling Ansible that the user associated with the ssh public key at the other end of the connection is a sudoer user (-b).
+
+1. `ansible all -i host_file.txt -a "tail -n 1 /etc/passwd`
+
+2. `ansible all -i host_file.txt -a "tail -n 1 /etc/shadow`
+
+3. `ansible all -b -i host_file.txt -a "tail -n 1 /etc/shadow`
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/767c928d-ef64-4cd7-a375-3f34947e1d96)
+
+
