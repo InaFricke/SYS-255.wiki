@@ -67,7 +67,40 @@ logged in as clone1
 
 <img width="529" alt="image" src="https://github.com/InaFricke/SYS-255/assets/112408740/a9f8a174-a09f-4c69-9589-64106ee0889d">
 
+#  ssh-agent
+
+passwordless  `loaded the ssh-agent and private key`
+
+Far too many administrators create ssh keys that are not protected by a passphrase.  This is analogous to leaving the keys to your Porsche laying around.  They do this because they still need to type in a passphrase to unlock the keys if they are so protected.  We will balance the security provided with a passphrase against the convenience of a totally passwordless solution by "caching" the passphrase in memory for an hour using the ssh-agent program.
+
+The following screenshot shows how to load the ssh-agent if it is not already loaded (note the rarely used back-ticks, above Tab) followed by adding the private key for 1 hour.  The subsequent ssh into clone3 does not prompt for a password.  Logout of clone3 with exit and login to clone2.
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/5e46fab4-cfe6-4084-a8a5-a9231701aa13)
 
 
+`eval `ssh-agent``
+
+`ssh-add -t 1h`
+
+`PW`
+
+### /etc/sudoers
+
+`sudo nano /etc/sudoers`
+
+delete the `#`
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/893eb844-1dda-480e-8d11-5de3d6adafc6)
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/e992dd9e-717b-4893-9967-25baeb333264)
+
+### PSSH
 
 
+1. `sudo yum install pssh`
+
+2. `vim host_file.txt`
+
+ina@10.0.5.71
+
+ina@10.0.5.72
