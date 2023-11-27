@@ -173,5 +173,17 @@ the /etc/passwd file is readable by everyone and the /etc/shadow file (which con
 ![image](https://github.com/InaFricke/SYS-255/assets/112408740/4d5d8990-31ec-4b64-b696-aa997e75e9f1)
 
 
+3. `vi index.txt`
+
+4. 
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/c6d8fc0a-820a-4ef8-abdd-4eb28bee2b4c)
+
+5. 
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/19aec201-356c-4998-bda9-40037f5381ae)
+
+6. 
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/2dbc0b44-edbb-49d2-b84a-5dbbc499ef1a)
+
+
 
 
