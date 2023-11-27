@@ -148,11 +148,23 @@ the /etc/passwd file is readable by everyone and the /etc/shadow file (which con
 
 ### Add port to firewall using ansible
 
-1. `ansible all -b -i host_file.txt -a "firewall-cmd --zone=public --add-port=3333/tcp --permanent"`
+1. `ansible all -b -i host_file.txt -a "firewall-cmd --add-port=3333/tcp "`
 
-![image](https://github.com/InaFricke/SYS-255/assets/112408740/71146575-8b29-4ecc-b6c9-2b7cb46d0d09)
-![image](https://github.com/InaFricke/SYS-255/assets/112408740/e4dd23cf-ac7a-44ab-80c8-f1c2672dda56)
 
-2. 
+2. `ansible all -b -i host_file.txt -a "firewall-cmd --list-all"`
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/d0860988-f59c-4f31-9ee3-f77b1c634307)
+
+
+## The Ansible Playbook
+
+1. On clone01, create a directory called “Nginx”
+
+`mkdir Nginx`
+
+2. Within that directory wget the following file
+
+ wget 
+
 
 
