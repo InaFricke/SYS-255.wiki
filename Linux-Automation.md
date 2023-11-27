@@ -164,7 +164,14 @@ the /etc/passwd file is readable by everyone and the /etc/shadow file (which con
 
 2. Within that directory wget the following file
 
- wget 
+`cd Nginx`
+
+`wget rb.gy/qqo51t`
+
+`vi qqo51t`
+
+![image](https://github.com/InaFricke/SYS-255/assets/112408740/4d5d8990-31ec-4b64-b696-aa997e75e9f1)
+
 
 
 
