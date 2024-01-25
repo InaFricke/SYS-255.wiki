@@ -131,6 +131,8 @@ Helpfull link:  https://docs.rackspace.com/docs/allow-web-traffic-in-a-firewalld
 
 `systemctl start httpd`
 
+ssh is port 22
+
 https://www.layerstack.com/resources/tutorials/Installing-Apache-server-on-Linux-Cloud-Servers
 
 5. on WKS enter `blog01-ina/` into google
